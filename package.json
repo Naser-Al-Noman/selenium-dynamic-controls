@@ -1,0 +1,22 @@
+{
+  "name": "selenium-dynamic-controls",
+  "version": "1.0.0",
+  "description": "Selenium assignment: automate dynamic controls tests",
+  "scripts": {
+    "test": "mocha --timeout 60000 test/**/*.test.js"
+  },
+  "keywords": [
+    "selenium",
+    "automation",
+    "mocha"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "chromedriver": "^159.0.0",
+    "mocha": "^11.7.5",
+    "selenium-webdriver": "^4.39.0"
+  },
+  "allowScripts": {
+    "chromedriver@159.0.0": true
+  }
+}
